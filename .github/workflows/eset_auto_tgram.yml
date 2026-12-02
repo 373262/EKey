@@ -11,7 +11,7 @@ jobs:
       - name: Generate key on Linux
         run: |
           ACCOUNT=0
-          KEY=5
+          KEY=2
           MAIL=emailfake
           KEY_TYPE=--key
           BRANCH=main
@@ -49,8 +49,8 @@ jobs:
       - name: Generate key on macOS
         run: |
           ACCOUNT=0
-          KEY=5
-          MAIL=fakemail
+          KEY=2
+          MAIL=emailfake
           KEY_TYPE=--key
           BRANCH=main
 
