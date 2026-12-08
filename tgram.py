@@ -535,15 +535,15 @@ def main(disable_exit=False):
                     ])
                     output_line = f'\n🛡 Продукт: *{l_name}*\n🕐 Срок действия: *{l_out_date}*\n🔐 Ключ активации: `{l_key}`'
                     if args['key']:
-                        activate_products = '\n🔓 Ключ подходит для:\n*▪️ ESET Smart Security Premium*\n*▪️ ESET HOME Security Premium*\n*▪️ ESET MOBILE SECURITY*'
+                        activate_products = '\n🔓 Ключ подходит для:\n*✔ ESET Smart Security Premium*\n*✔ ESET HOME Security Premium*\n*✔ ESET MOBILE SECURITY*'
                         hashtags = '\n\n\\#ESET \\#NOD32 \\#ESS \\#ESSP \\#HomeSecurity \\#SmartSecurity \\#keys \\#license'
                         photo_attachment = 'photo-203143822_457239282'
                     if args['small_business_key']:
-                        activate_products = '\n🔓 Ключ подходит для:\n*▪️ ESET Small Business Security*\n*▪️ ESET Cyber Security \(MacOS\)*\n*▪️ ESET Mobile Security*\n*▪️ ESET Smart TV Security*\n*▪️ ESET Safe Server*'
+                        activate_products = '\n🔓 Ключ подходит для:\n*✔ ESET Small Business Security*\n*✔ ESET Cyber Security \(MacOS\)*\n*✔ ESET Mobile Security*\n*✔ ESET Smart TV Security*\n*✔ ESET Safe Server*'
                         hashtags = '\n\n\\#ESET \\#NOD32 \\#ESBS \\#SmallBusiness \\#keys \\#license'
                         photo_attachment = 'photo-203143822_457239283'
                     if args['vpn_codes']:
-                        activate_products = '\n🔓 Ключ подходит для:\n*▪️ ESET Small Business Security*\n*▪️ ESET Cyber Security \(MacOS\)*\n*▪️ ESET Mobile Security*\n*▪️ ESET Smart TV Security*\n*▪️ ESET Safe Server*'
+                        activate_products = '\n🔓 Ключ подходит для:\n*✔ ESET Small Business Security*\n*✔ ESET Cyber Security \(MacOS\)*\n*✔ ESET Mobile Security*\n*✔ ESET Smart TV Security*\n*✔ ESET Safe Server*'
                         hashtags = '\n\n\\#ESET \\#NOD32 \\#ESBS \\#SmallBusiness \\#keys \\#license'
                         photo_attachment = 'photo-203143822_457239283'
                     bot.send_message(-1002475137672, activate_products + "\n\n" + ">>⚠ Перед активацией ключом необходимо выйти из учетной записи ESET" +"\n\n" + output_line + "\n\n" + please_comment +"\n\n[⚡️ Поддержать\!](https://telegram\.me/boost/mynod32) \| [💰*Ключ на 90 дней*](https://telegram\.me/mynod32\?direct)\n\n" + "||[🚀 *QPNet*](https://telegram\.me/qpnetrubot\?start\=tggroup) \- быстрый, безопасный КВН\!||" + hashtags, disable_web_page_preview=True, disable_notification=True, protect_content=True)
@@ -608,11 +608,11 @@ def main(disable_exit=False):
                         ])
                     output_line = f'\n🛡 Продукт: *{l_name}*\n🕐 Срок действия: *{l_out_date}*\n🔐 Ключ активации: `{l_key}`'
                     if args['key']:
-                        activate_products = '\n🔓 Ключ подходит для:\n*▪️ ESET Smart Security Premium*\n*▪️ ESET HOME Security Premium*\n*▪️ ESET MOBILE SECURITY*'
+                        activate_products = '\n🔓 Ключ подходит для:\n*✔ ESET Smart Security Premium*\n*✔ ESET HOME Security Premium*\n*✔ ESET MOBILE SECURITY*'
                         hashtags = '\n\n\#ESET \\#NOD32 \\#НОД32 \\#ESS \\#ESSP \\#HomeSecurity \\#SmartSecurity \\#keys \\#license'
                         photo_attachment = 'photo-203143822_457239282'
                     if args['small_business_key']:
-                        activate_products = '\n🔓 Ключ подходит для:\n*▪️ ESET Small Business Security*\n*▪️ ESET Cyber Security \(MacOS\)*\n*▪️ ESET Mobile Security*\n*▪️ ESET Smart TV Security*\n*▪️ ESET Safe Server*'
+                        activate_products = '\n🔓 Ключ подходит для:\n*✔ ESET Small Business Security*\n*✔ ESET Cyber Security \(MacOS\)*\n*✔ ESET Mobile Security*\n*✔ ESET Smart TV Security*\n*✔ ESET Safe Server*'
                         hashtags = '\n\n\\#ESET \\#НОД32 \\#NOD32 \\#ESBS \\#SmallBusiness \\#keys \\#license'
                         photo_attachment = 'photo-203143822_457239283'
                         bot.send_message(-1002475137672, activate_products + "\n\n" + ">>⚠ Перед активацией ключом необходимо выйти из учетной записи ESET" +"\n\n" + output_line + "\n\n" + please_comment +"\n\n[⚡️ Поддержать\!](https://telegram\.me/boost/mynod32) \| [💰*Ключ на 90 дней*](https://telegram\.me/mynod32\?direct)\n\n" + "||[🚀 *QPNet*](https://telegram\.me/qpnetrubot\?start\=tggroup) \- быстрый, безопасный КВН\!||" + hashtags, disable_web_page_preview=True, disable_notification=True, protect_content=True)
